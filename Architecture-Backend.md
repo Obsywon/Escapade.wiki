@@ -25,6 +25,9 @@ L'utilisation conjointe d'Entity Framework Core et de CosmosDB dans notre archit
 # Source 
 
 https://medium.com/@harrison.childs/serverless-crud-app-with-azure-functions-cosmos-db-and-ef-core-part-1-610d2369c9a
+
 https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-http-webhook-trigger?tabs=python-v2%2Cisolated-process%2Cnodejs-v4%2Cfunctionsv2&pivots=programming-language-csharp
+
 https://learn.microsoft.com/fr-fr/azure/api-management/import-function-app-as-api
+
 https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-your-first-function-visual-studio
