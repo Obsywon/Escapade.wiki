@@ -13,3 +13,7 @@ Azure Log Analytics permet la collecte, la recherche et l'analyse des logs gén�
 - Azure Function (Service serverless qui permet d'exécuter du code, dans notre application nous utilisons un HTTP Trigger)
 - Application Insight (Service de surveillance et de diagnostic pour les applications web.)
 - Plan App Service (Il s'agit d'un plan d'hébergement pour les applications web dans Azure. Il permet de déployer et de gérer des applications web, des API, et des applications mobiles.)
+
+# Source 
+
+https://learn.microsoft.com/fr-fr/azure/cloud-adoption-framework/ready/azure-best-practices/resource-abbreviations
