@@ -34,3 +34,5 @@ Bien que cette solution soit pratique, elle reste une découverte enrichissante 
 # Source
 
 https://chillicream.com/docs/hotchocolate/v13/fetching-data/fetching-from-rest
+
+https://learn.microsoft.com/en-us/azure/api-management/graphql-api?tabs=portal
