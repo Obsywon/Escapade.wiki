@@ -29,3 +29,8 @@ Nous avons découvert qu'il était possible de réutiliser une API Rest déjà e
 Dans notre cas, l'API Rest comprend les endpoints pour les opérations CRUD des utilisateurs. Ainsi, l'intégrer ou la recréer manuellement avec les requêtes Query et Mutation de GraphQL ne prendrait pas beaucoup plus de temps. Cependant, pour des API plus complexes, cette approche serait encore plus avantageuse.
 
 Bien que cette solution soit pratique, elle reste une découverte enrichissante que nous sommes ravis d'avoir mise en œuvre.
+
+
+# Source
+
+https://chillicream.com/docs/hotchocolate/v13/fetching-data/fetching-from-rest
