@@ -16,7 +16,7 @@ Azure Log Analytics permet la collecte, la recherche et l'analyse des logs gén�
 
 # Schéma
 
-<img src="https://github.com/Obsywon/Escapade/assets/78207168/ebac0ebe-2480-4052-ad85-0c8f8d0b66c5" alt="Schéma des ressources Azure" width="500" height="700">
+<img src="https://github.com/Obsywon/Escapade/assets/78207168/69bd5d98-7bab-46b0-9ce8-41d0d1ce89f5" alt="Schéma des ressources Azure" width="490" height="675">
 
 
 # Source 
