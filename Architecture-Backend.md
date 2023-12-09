@@ -24,9 +24,7 @@ L'utilisation conjointe d'Entity Framework Core et de CosmosDB dans notre archit
 
 # Schéma
 
-
-![Architecture](https://github.com/Obsywon/Escapade/assets/78207168/ad784631-7c95-4ec3-8137-8836ffa67796)
-
+<img src="https://github.com/Obsywon/Escapade/assets/78207168/ad784631-7c95-4ec3-8137-8836ffa67796" alt="Architecture Backend" width="450" height="800">
 
 # Source 
 
