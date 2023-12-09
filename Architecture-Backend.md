@@ -22,6 +22,12 @@ CosmosDB s'est révélée être une base de données documentaire, stockant les 
 ## EF Core et CosmoDB
 L'utilisation conjointe d'Entity Framework Core et de CosmosDB dans notre architecture renforce notre capacité à gérer efficacement les données, en combinant les avantages d'un ORM bien établi avec la flexibilité d'une base de données documentaire dans le cloud. Cette combinaison offre une solution complète, alignée sur nos besoins spécifiques et notre environnement technologique Azure.
 
+# Schéma
+
+
+![Architecture](https://github.com/Obsywon/Escapade/assets/78207168/ad784631-7c95-4ec3-8137-8836ffa67796)
+
+
 # Source 
 
 https://medium.com/@harrison.childs/serverless-crud-app-with-azure-functions-cosmos-db-and-ef-core-part-1-610d2369c9a
