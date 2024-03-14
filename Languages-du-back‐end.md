@@ -7,3 +7,7 @@ Au début de notre projet, nous avons hésité sur le langage à utiliser pour l
 Pour le côté back, il nous était aussi conseillé de mettre en place une API GraphQL. Après plusieurs recherches, nous avons vu que la technologie la plus couramment utilisée pour faire le lien entre NodeJS et GraphQL est Apollo Server. Apollo permet de déployer un serveur compatible avec GraphQL et facilite donc sa mise en place. Il existe une documentation assez claire sur comment intégrer Apollo au sein d'un projet Nodejs. De même, il existe aussi des ressources pour intégrer Azure Function à un projet Nodejs. Cependant, nous nous sommes rendus compte qu'il y a beaucoup moins de documentation sur la manière d'intégrer à la fois GraphQL et Azure Function au sein d'un même projet Nodejs.
 
 Au vu de la documentation disponible en C#, nous avons donc choisi de nous orienter plutôt vers ce langage de programmation pour le back end.
+
+# Sources
+
+https://www.apollographql.com/docs/apollo-server/
