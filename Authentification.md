@@ -1,4 +1,4 @@
-# Une solution actuelle pour l'authentification.
+# Une solution actuelle pour l'authentification : Firebase
 
 Nous avons effectué des recherches approfondies et identifié plusieurs solutions potentielles, parmi lesquelles Identity Server, Firebase, Azure Id, et la création d'un token JWT directement via le code source.
 
@@ -6,8 +6,19 @@ Identity Server, Firebase, et Azure Id utilisent des technologies modernes et re
 
 Suite à une période de réflexion et de concertation au sein de notre groupe, nous avons décidé d'opter pour Firebase et de déléguer ainsi le processus d'authentification à cette plateforme.
 
+## Implémentation
 
-# Problème avec HotChocolate & Azure Function
+L'inscription se fait en émettant une requête GraphQL d'inscription vers le serveur. Le serveur se charge ensuite d'inscrire l'utilisateur dans Firebase puis d'enregistrer ses données dans CosmoDB. 
+
+L'authentification se fait par le biais de Firebase; l'utilisateur s'authentifie avec son adresse e-mail et son mot de passe et Firebase retourne un JWT Token. Le token est ensuite utilisé par ApolloClient (côté utilisateur) pour pouvoir interagir avec le backend. Celui-ci vérifie ces tokens en interagissant avec Firebase.
+
+## Problème rencontré
+
+Nous avons rapidement pu constater que l'authentification fonctionne lorsque nous ajoutions un jeton d'authentification dans le header Authorization manuellement via l'interface fourni par BananaCakePop pour créer des requêtes GraphQL. Les requêtes qui nécessitent l'authentification fonctionnent et rejettent les autres. 
+Le problème survient lorsque nous avons voulu implémenter cette méthode dans l'application React Native, en insérant le token dans le contexte (et donc, le header Authorization) d'ApolloClient. Nous rencontrons aussi des difficultés pour débugger ces requêtes : les outils de debuggage (DevTools proposés par React Native, add-on proposés par Apollo) ne permettent pas à récupérer les requêtes émises; seuls les réponses (les erreurs) y sont visibles. Celles-ci ne sont pas assez explicites. Côté serveur, il est possible d'afficher le token envoyé seulement lorsque l'interface BananaCakePop est utilisée, et Firebase permet bien d'authentifié l'utilisateur qui fait la requête.
+
+
+# Authentification problématique avec HotChocolate & Azure Function
 
 Nous avons rencontré des difficultés lors de la mise en place de l'authentification des requêtes de l'API GraphQL utilisant HotChocolate et notre fonction Azure. Plus précisément, bien que les méthodes (Query et Mutation) soient gérées avec une annotation [Authorize] dans HotChocolate, nous avons éprouvé des difficultés à authentifier correctement un utilisateur. Malgré la génération d'un token valide grâce à Firebase, lorsqu'il est passé dans l'en-tête d'une requête GraphQL, l'utilisateur est signalé comme non authentifié. 
 
