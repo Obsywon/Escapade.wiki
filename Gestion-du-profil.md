@@ -6,7 +6,7 @@ L'accès à ces fonctionnalités est possible grâce l'utilisation de react-
 # Consulter son profil
 La consultation du profil se base sur ApolloClient (donc une requête GraphQL) et le stockage des données dans CosmoDB pour récupérer les données.
 Voici un diagramme (simplifié, qui suppose que l'utilisateur est bien authentifié) pour détailler le processus côté frontend:
-```
+```mermaid
 sequenceDiagram
     User->>+router: Veut consulter son profil
     router->>+ ProfileScreen: render()
