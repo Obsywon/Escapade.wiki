@@ -8,3 +8,6 @@ Les endpoints de l'API associés à la gestion des utilisateurs sont conformes a
 
 ## Swagger
 Par la suite, nous avons décidé d'ajouter Swagger à notre API. L'avantage de Swagger réside dans sa capacité à générer une documentation interactive appelée Swagger UI disponible via l'url /api/swagger/ui. Cette interface nous permet de visualiser et de tester les différentes fonctionnalités de l'API directement depuis le navigateur. 
+
+## Suppression de l'API Rest du projet
+Nous avons finalement décider de migrer notre API sur une API GraphQL. L'API Rest a donc été totalement supprimé du projet.
