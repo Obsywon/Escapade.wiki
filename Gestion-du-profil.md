@@ -6,6 +6,20 @@ L'accès à ces fonctionnalités est possible grâce l'utilisation de react-
 # Consulter son profil
 La consultation du profil se base sur ApolloClient (donc une requête GraphQL) et le stockage des données dans CosmoDB pour récupérer les données.
 Voici un diagramme (simplifié, qui suppose que l'utilisateur est bien authentifié) pour détailler le processus côté frontend:
+```
+sequenceDiagram
+    User->>+router: Veut consulter son profil
+    router->>+ ProfileScreen: render()
+    ProfileScreen-->>router: S'affiche
+    router-->>-User: Page visible
+    ProfileScreen->>+backend: getUserByID()
+    ProfileScreen->>ProfileScreen: Re-render (loading)
+    backend->>-ProfileScreen: Réponse
+    ProfileScreen->>ProfileScreen: Re-render (info user)
+    ProfileScreen-->-User: Page contient données user
+```
+
+
 ![image](https://github.com/Obsywon/Escapade/assets/86168898/ddd07c75-2534-412f-b7e8-8d0d73fde5f7)
 
 
