@@ -1,5 +1,7 @@
 # Architecture Backend (Controller, Service, Repository)
 
+![Archi](https://github.com/Obsywon/Escapade/assets/78207168/d98b99b7-54ba-45b2-9e9a-9a3ae7004dcb)
+
 ## Couche Controller
 Afin de structurer de manière optimale notre projet, nous avons décidé de le diviser en trois couches distinctes. Commençons par présenter la couche Contrôleur. Elle joue un rôle essentiel dans le routage des requêtes HTTP émises par le frontend.
 
