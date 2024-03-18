@@ -9,6 +9,7 @@ Voici un diagramme (simplifié, qui suppose que l'utilisateur est bien authentif
 
 ```mermaid
 sequenceDiagram
+    actor User
     User->>+router: Veut consulter son profil
     create participant ProfileScreen
     router->>+ ProfileScreen: render()
