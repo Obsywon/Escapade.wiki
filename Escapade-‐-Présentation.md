@@ -10,5 +10,7 @@ Les composants de l'interface proviennent majoritairement de [React Native Paper
 
 # Illustration
 
-![Screenshot_20240318_214023_Expo_Go](https://github.com/Obsywon/Escapade/assets/78207168/7034fd08-c7a4-4415-9f48-cec63143c431)
+![Screenshot_20240318_214023_Expo_Go](https://github.com/Obsywon/Escapade/assets/78207168/c9d0b946-3921-48e3-a92b-895446e2869f)
+
+
 
