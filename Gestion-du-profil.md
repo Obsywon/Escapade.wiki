@@ -10,6 +10,7 @@ Voici un diagramme (simplifié, qui suppose que l'utilisateur est bien authentif
 ```mermaid
 sequenceDiagram
     User->>+router: Veut consulter son profil
+    create participant ProfileScreen
     router->>+ ProfileScreen: render()
     ProfileScreen-->>router: S'affiche
     router-->>-User: Page visible
