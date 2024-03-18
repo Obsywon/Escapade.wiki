@@ -38,3 +38,11 @@ https://github.com/SingletonSean/graphql-demo-net
 De même, l'authentification a été fructueuse avec un projet .NET Azure Function et une API REST. Vous pouvez trouver un exemple ici :
 
 https://github.com/SingletonSean/bugporter
+
+# Schéma Inscription :
+
+![Insc](https://github.com/Obsywon/Escapade/assets/78207168/0f731b0d-826d-4de3-b531-98b43748ec66)
+
+# Schéma Connexion :
+
+![Blank diagram](https://github.com/Obsywon/Escapade/assets/78207168/021daa5b-2b80-4004-9d44-5a6dab6bf695)
