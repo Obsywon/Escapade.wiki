@@ -6,6 +6,7 @@ L'accès à ces fonctionnalités est possible grâce l'utilisation de react-
 # Consulter son profil
 La consultation du profil se base sur ApolloClient (donc une requête GraphQL) et le stockage des données dans CosmoDB pour récupérer les données.
 Voici un diagramme (simplifié, qui suppose que l'utilisateur est bien authentifié) pour détailler le processus côté frontend:
+
 ```mermaid
 sequenceDiagram
     User->>+router: Veut consulter son profil
@@ -18,10 +19,6 @@ sequenceDiagram
     ProfileScreen->>ProfileScreen: Re-render (info user)
     ProfileScreen-->-User: Page contient données user
 ```
-
-
-![image](https://github.com/Obsywon/Escapade/assets/86168898/ddd07c75-2534-412f-b7e8-8d0d73fde5f7)
-
 
 ApolloClient permet de mettre en cache les données reçues, ce qui permet de réduire la quantité de requête -- mais ne garantie pas que les données affichées soient encore d'actualité. Nous avons expérimenté et choisis d'utiliser une méthode de caching qui garde les données précédentes le temps de faire une nouvelle requête.
 
