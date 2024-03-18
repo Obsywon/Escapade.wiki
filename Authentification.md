@@ -17,6 +17,9 @@ L'authentification se fait par le biais de Firebase; l'utilisateur s'authentifie
 Nous avons rapidement pu constater que l'authentification fonctionne lorsque nous ajoutions un jeton d'authentification dans le header Authorization manuellement via l'interface fourni par BananaCakePop pour créer des requêtes GraphQL. Les requêtes qui nécessitent l'authentification fonctionnent et rejettent les autres. 
 Le problème survient lorsque nous avons voulu implémenter cette méthode dans l'application React Native, en insérant le token dans le contexte (et donc, le header Authorization) d'ApolloClient. Nous rencontrons aussi des difficultés pour débugger ces requêtes : les outils de debuggage (DevTools proposés par React Native, add-on proposés par Apollo) ne permettent pas à récupérer les requêtes émises; seuls les réponses (les erreurs) y sont visibles. Celles-ci ne sont pas assez explicites. Côté serveur, il est possible d'afficher le token envoyé seulement lorsque l'interface BananaCakePop est utilisée, et Firebase permet bien d'authentifié l'utilisateur qui fait la requête.
 
+## Solution
+Pour trouver une solution et accéder aux requêtes émises par ApolloClient, nous avons choisis de développer localement une petite application web avec les mêmes paramètres et dépendances. Grâce à cela, nous nous sommes rendus compte que le problème venait de la manière dont nous ajoutions l'objet qui contient le header au constructeur du client. En effet, cet objet écrasait l'URI destinataire en le remplaçant par celui par défaut, qui ne correspondait pas à l'URL du serveur en production ou local. A partir de cela, il a été assez facile de corriger notre erreur. L'authentification fonctionne.
+
 
 # Authentification problématique avec HotChocolate & Azure Function
 
