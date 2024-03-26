@@ -52,7 +52,7 @@
 
 # Sprint 4
 
-## Du 02/01/2024 au 16/01/2024
+## Du 02/01/2024 au 23/01/2024
 
 **Principal objectif :** Mise en place de l'authentification
 
@@ -68,16 +68,48 @@
 
 # Sprint 5
 
-## Du 16/01/2023 au 30/01/2024
+## Du 23/01/2024 au 13/02/2024
 
 **Principal objectif :** Déploiement de l'application sur Azure
 
 **Principales réalisations :**
 
--Dé
+-Déploiement de l'application Asp.net sur Azure.
 
 **Backlog :**
 
--Toutes les tâches ont été réalisées.
+-Nettoyage des ressources Azure
+
+# Sprint 6
+
+## Du 13/02/2024 au 05/03/2024
+
+**Principal objectif :** Mise en place de la navigation
+
+**Principales réalisations :**
+
+-Ajouter la navigation pour les itinéraires.
+
+**Backlog :**
+
+-Créer une page de favoris.
+
+# Sprint 7
+
+## Du 05/03/2024 au 20/03/2024
+
+**Principal objectif :** Finir 
+
+**Principales réalisations :**
+
+-Ajouter la navigation pour les itinéraires.
+
+**Backlog :**
+
+-Créer une page de favoris.
+
+
+
+
 
 
