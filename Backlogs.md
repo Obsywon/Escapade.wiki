@@ -1,16 +1,18 @@
+![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe)
 Après réflexion, nous aurions découpés et organisés nos user stories de cette manière:
 
-1. Je souhaite pouvoir m’inscrire à l’application avec une adresse e-mail et un mot de passe.
+| User story | Story point |
+| Je souhaite pouvoir m’inscrire à l’application avec une adresse e-mail et un mot de passe. | 3 |
 ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe)
 2. En tant qu’utilisateur, je souhaite pouvoir m’authentifier avec mon adresse e-mail et mon mot de passe.
-* En tant qu'utilisateur, je souhaite être authentifier automatiquement pendant un certain temps, après une première authentification sur un mobile. 
-* En tant qu’utilisateur connecté, je veux pouvoir me déconnecter. 
+3. En tant qu'utilisateur, je souhaite être authentifier automatiquement pendant un certain temps, après une première authentification sur un mobile. 
+4. En tant qu’utilisateur connecté, je veux pouvoir me déconnecter. 
 ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe)
 
 
 
-* En tant qu’utilisateur, je veux pouvoir chercher des points d'intérêts en fonction de ma position géographique
-* En tant qu’utilisateur, je veux pouvoir chercher des points d'intérêten fonction de leur catégorie (attraction touristique, musées, etc.)
+5. En tant qu’utilisateur, je veux pouvoir chercher des points d'intérêts en fonction de ma position géographique
+6. En tant qu’utilisateur, je veux pouvoir chercher des points d'intérêten fonction de leur catégorie (attraction touristique, musées, etc.)
 * En tant qu’utilisateur, je veux pouvoir limiter le nombre de points d'intérêt à afficher lors d'une recherche
 * En tant qu’utilisateur, je veux pouvoir ajouter un nouveau lieu avec ma position géographique actuelle
 * En tant qu’utilisateur, je veux pouvoir ajouter un nouveau lieu en sélectionnant sa position.
