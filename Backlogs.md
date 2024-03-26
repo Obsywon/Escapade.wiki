@@ -1,8 +1,8 @@
 Après réflexion, nous aurions découpés et organisés nos user stories de cette manière:
 
-* Je souhaite pouvoir m’inscrire à l’application avec une adresse e-mail et un mot de passe.
+1. Je souhaite pouvoir m’inscrire à l’application avec une adresse e-mail et un mot de passe.
 ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe)
-* En tant qu’utilisateur, je souhaite pouvoir m’authentifier avec mon adresse e-mail et mon mot de passe.
+2. En tant qu’utilisateur, je souhaite pouvoir m’authentifier avec mon adresse e-mail et mon mot de passe.
 * En tant qu'utilisateur, je souhaite être authentifier automatiquement pendant un certain temps, après une première authentification sur un mobile. 
 * En tant qu’utilisateur connecté, je veux pouvoir me déconnecter. 
 ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe)
