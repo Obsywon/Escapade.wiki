@@ -19,5 +19,27 @@ L'utilisateur n'a accès aux différentes fonctionnalités de l'application qu'u
 ## Fonctionnement détaillé
 
 ![image](https://github.com/Obsywon/Escapade/assets/81462334/61e53ab1-ccf9-4302-bf53-4d8bacc61a28)
-
+```mermaid
+flowchart TD
+    A( ) --> |Application started| B(Welcome page)
+    B --> C{Se connecter?}
+    C --> |False| D(Register Page)
+    C --> |True| E(Connection Page)
+    D --> |Register user| F( )
+    E --> |Connexion réussie| G(Dashboard)
+    G --> H{Navigate app}
+    H --> G
+    G --> |Search for places|I(Display found places)
+    I --> H
+    G --> |Parameter a trip|J(Display trips)
+    J --> |Pick trip| K(Open Google Map)
+    H --> L(Profile page)
+    L --> |Disconnect| M( )
+    L --> |Modify user profile| N(Update Profile Page)
+    N --> L
+    H --> O(Create Place Page)
+    O --> |Set parameters| P{Send data}
+    P --> |New place saved| G
+    P --> |Fail| O
+```
 
