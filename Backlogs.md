@@ -23,7 +23,8 @@ Après réflexion, nous aurions découpés et organisés nos user stories de cet
 | ![redcross](https://github.com/Obsywon/Escapade/assets/86168898/0f0c9eed-93b8-4cb4-9af7-59314542d8ad) En tant que créateur de lieux, je veux pouvoir consulter les lieux que j'ai crée. | 1 | - |
 | ![redcross](https://github.com/Obsywon/Escapade/assets/86168898/0f0c9eed-93b8-4cb4-9af7-59314542d8ad) En tant que créateur d'un lieu, je veux pouvoir le modifier. | 3 | - |
 | ![redcross](https://github.com/Obsywon/Escapade/assets/86168898/0f0c9eed-93b8-4cb4-9af7-59314542d8ad) En tant que créateur d'un lieu, je veux pouvoir le supprimer. | 3 | - |
-| ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe) En tant qu'utilisateur, je veux pouvoir créer un trajet à partir d'une liste de lieux.  | 5 | 3 |
+| ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe) En tant qu'utilisateur, je veux pouvoir créer un trajet à partir d'une liste de lieux.  | 3 | 3 |
+| ![redcross](https://github.com/Obsywon/Escapade/assets/86168898/0f0c9eed-93b8-4cb4-9af7-59314542d8ad) En tant qu'utilisateur, je veux pouvoir enregistrer un nouveau trajet.  | 3 | - |
 | ![redcross](https://github.com/Obsywon/Escapade/assets/86168898/0f0c9eed-93b8-4cb4-9af7-59314542d8ad) En tant que créateur d'un trajet, je veux pouvoir le modifier. | 3 | - |
 | ![redcross](https://github.com/Obsywon/Escapade/assets/86168898/0f0c9eed-93b8-4cb4-9af7-59314542d8ad) En tant que créateur d'un trajet, je veux pouvoir le supprimer. | 1 | - |
 | ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe) En tant qu'un utilisateur, je veux pouvoir afficher un trajet sur une carte. | 3 | 3 |
