@@ -47,4 +47,24 @@ https://github.com/SingletonSean/bugporter
 ![Blank diagram](https://github.com/Obsywon/Escapade/assets/78207168/f4cba349-6041-4d1a-88cf-03be77dc6b35)
 
 # Diagramme séquence Inscription
+```mermaid
+sequenceDiagram
+    actor Utilisateur
+    participant Système
+
+    Utilisateur->>+Système: S'inscrit sur la plateforme
+    Utilisateur->>Système: Fournit ses informations (nom, prénom, e-mail, mot de passe, date de naissance)
+
+    alt Données valides
+        Système->>Système: Vérification des données
+        Système->>Système: Création utilisateur dans la base de données
+        Système->>Utilisateur: Envoi confirmation d'inscription
+    else Données invalides
+        Système->>-Utilisateur: Affichage message d'erreur
+    end
+```
+
+    
+
+
 
