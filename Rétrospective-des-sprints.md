@@ -12,7 +12,7 @@
 
 -Mise en place de la base de données.
 
--Mise en place d'une API Rest pour gérer les utilisateurs.
+-Mise en place d'une API REST pour gérer les utilisateurs.
 
 **Backlog :**
 
@@ -20,7 +20,7 @@
 
 # Sprint 2
 
-## Du 22/11/2023 au 03/12/2023
+## Du 21/11/2023 au 05/12/2023
 
 **Principal objectif :** Faire le lien entre le front et le back
 
@@ -35,5 +35,49 @@
 -Faire en sorte que l'utilisateur reste connecté lorsqu'il quitte l'application.
 
 -Pourvoir déconnecter l'utilisateur.
+
+# Sprint 3
+
+## Du 05/12/2023 au 19/12/2023
+
+**Principal objectif :** Refactoriser l'API REST en API Graphql
+
+**Principales réalisations :**
+
+-Intégration de Graphql au projet.
+
+**Backlog :**
+
+-Création APIM sur Azure.
+
+# Sprint 4
+
+## Du 02/01/2024 au 16/01/2024
+
+**Principal objectif :** Mise en place de l'authentification
+
+**Principales réalisations :**
+
+-Décommissions de l'ancien Projet Azure Function.
+
+-Ajout de Firebase pour la gestion de l'authentification.
+
+**Backlog :**
+
+-Toutes les tâches ont été réalisées.
+
+# Sprint 5
+
+## Du 16/01/2023 au 30/01/2024
+
+**Principal objectif :** Déploiement de l'application sur Azure
+
+**Principales réalisations :**
+
+-Dé
+
+**Backlog :**
+
+-Toutes les tâches ont été réalisées.
 
 
