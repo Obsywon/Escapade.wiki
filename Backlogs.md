@@ -7,10 +7,6 @@ Après réflexion, nous aurions découpés et organisés nos user stories de cet
 | En tant qu’utilisateur, je souhaite pouvoir m’authentifier avec mon adresse e-mail et mon mot de passe. | - |
 | En tant qu'utilisateur, je souhaite être authentifier automatiquement pendant un certain temps, après une première authentification sur un mobile.  | - |
 | En tant qu’utilisateur connecté, je veux pouvoir me déconnecter.  | - |
-
-
-
-
 | En tant qu’utilisateur, je veux pouvoir chercher des points d'intérêts en fonction de ma position géographique | - |
 | En tant qu’utilisateur, je veux pouvoir chercher des points d'intérêten fonction de leur catégorie (attraction touristique, musées, etc.) | - |
 | En tant qu’utilisateur, je veux pouvoir limiter le nombre de points d'intérêt à afficher lors d'une recherche | - |
@@ -19,8 +15,6 @@ Après réflexion, nous aurions découpés et organisés nos user stories de cet
 | En tant qu’utilisateur, je veux pouvoir mettre un lieu en favori | - |
 | En tant qu’utilisateur, je veux pouvoir voir les informations sur mon profil | - |
 | En tant qu’utilisateur, je veux pouvoir modifier et ajouter des informations sur mon profil  | - |
-
-
 | En tant qu'utilisateur, je souhaite pouvoir m'authentifier en utilisant d'autres services (Google, Meta, etc.) | - |
 | En tant qu'utilisateur, je veux pouvoir noter des lieu. | - |
 | En tant qu'utilisateur, je veux pouvoir commenter les lieux proposés par d'autres utilisateurs. | - |
@@ -29,12 +23,10 @@ Après réflexion, nous aurions découpés et organisés nos user stories de cet
 | En tant que créateur de lieux, je veux pouvoir consulter les lieux que j'ai crée. | - |
 | En tant que créateur d'un lieu, je veux pouvoir le modifier. | - |
 | En tant que créateur d'un lieu, je veux pouvoir le supprimer. | - |
-
 | En tant qu'utilisateur, je veux pouvoir créer un trajet à partir d'une liste de lieux.  | - |
 | En tant que créateur d'un trajet, je veux pouvoir le modifier. | - |
 | En tant que créateur d'un trajet, je veux pouvoir le supprimer. | - |
 | En tant qu'un utilisateur, je veux pouvoir afficher un trajet sur une carte. | - |
-
 | En tant qu'utilisateur, je veux pouvoir effectuer une recherche parmi mes lieux favoris | - |
 | En tant qu'utilisateur, je veux pouvoir faire une recherche parmi les lieux que j'ai crée | - |
 
