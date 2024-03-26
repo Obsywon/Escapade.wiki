@@ -18,7 +18,6 @@ L'utilisateur n'a accès aux différentes fonctionnalités de l'application qu'u
 
 ## Fonctionnement détaillé
 
-![image](https://github.com/Obsywon/Escapade/assets/81462334/61e53ab1-ccf9-4302-bf53-4d8bacc61a28)
 ```mermaid
 flowchart TD
     A( ) --> |Application started| B(Welcome page)
