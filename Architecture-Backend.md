@@ -1,7 +1,6 @@
 # Architecture Backend (Controller, Service, Repository)
-![Archi](https://github.com/Obsywon/Escapade/assets/78207168/5724274b-58e4-4038-83fa-9621a6306cb5)
 
-![Archi](https://github.com/Obsywon/Escapade/assets/78207168/d98b99b7-54ba-45b2-9e9a-9a3ae7004dcb)
+![Archi (2)](https://github.com/Obsywon/Escapade/assets/78207168/4b4153e8-0e97-4f61-a06a-6acff9de190c)
 
 ## Couche Controller
 Afin de structurer de manière optimale notre projet, nous avons décidé de le diviser en trois couches distinctes. Commençons par présenter la couche Contrôleur. Elle joue un rôle essentiel dans le routage des requêtes HTTP émises par le frontend.
@@ -24,10 +23,6 @@ CosmosDB s'est révélée être une base de données documentaire, stockant les 
 
 ## EF Core et CosmoDB
 L'utilisation conjointe d'Entity Framework Core et de CosmosDB dans notre architecture renforce notre capacité à gérer efficacement les données, en combinant les avantages d'un ORM bien établi avec la flexibilité d'une base de données documentaire dans le cloud. Cette combinaison offre une solution complète, alignée sur nos besoins spécifiques et notre environnement technologique Azure.
-
-# Schéma
-
-<img src="https://github.com/Obsywon/Escapade/assets/78207168/ad784631-7c95-4ec3-8137-8836ffa67796" alt="Architecture Backend" width="450" height="800">
 
 # Source 
 
