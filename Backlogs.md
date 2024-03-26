@@ -2,6 +2,7 @@
 Après réflexion, nous aurions découpés et organisés nos user stories de cette manière:
 
 | User story | Story point |
+| -- | -- |
 | Je souhaite pouvoir m’inscrire à l’application avec une adresse e-mail et un mot de passe. | 3 |
 ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe)
 2. En tant qu’utilisateur, je souhaite pouvoir m’authentifier avec mon adresse e-mail et mon mot de passe.
