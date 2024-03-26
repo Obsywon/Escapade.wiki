@@ -1,4 +1,5 @@
 # Architecture Backend (Controller, Service, Repository)
+![Archi](https://github.com/Obsywon/Escapade/assets/78207168/5724274b-58e4-4038-83fa-9621a6306cb5)
 
 ![Archi](https://github.com/Obsywon/Escapade/assets/78207168/d98b99b7-54ba-45b2-9e9a-9a3ae7004dcb)
 
