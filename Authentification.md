@@ -41,8 +41,7 @@ https://github.com/SingletonSean/bugporter
 
 # Schéma Inscription
 
-![Insc](https://github.com/Obsywon/Escapade/assets/78207168/0f731b0d-826d-4de3-b531-98b43748ec66)
+![Insc](https://github.com/Obsywon/Escapade/assets/78207168/89a7e0b1-c3c7-4ce5-8e23-e2a0a188dc48)
 
 # Schéma Connexion
-
-![Blank diagram](https://github.com/Obsywon/Escapade/assets/78207168/021daa5b-2b80-4004-9d44-5a6dab6bf695)
+![Blank diagram](https://github.com/Obsywon/Escapade/assets/78207168/f4cba349-6041-4d1a-88cf-03be77dc6b35)
