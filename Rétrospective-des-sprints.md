@@ -98,15 +98,17 @@
 
 ## Du 05/03/2024 au 20/03/2024
 
-**Principal objectif :** Finir 
+**Principal objectif :** Finaliser les tâches en cours. 
 
 **Principales réalisations :**
 
--Ajouter la navigation pour les itinéraires.
+-Mise en place et implémentation de la page profil.
+
+-Ajout de pages et de diagrammes dans le wiki.
 
 **Backlog :**
 
--Créer une page de favoris.
+-Toutes les tâches ont été réalisées.
 
 
 
