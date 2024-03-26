@@ -14,7 +14,7 @@
 
 -Mise en place d'une API Rest pour gérer les utilisateurs.
 
-**Backlog : **
+**Backlog :**
 
 -Toutes les tâches prévues ont pu être réalisées.
 
@@ -28,7 +28,7 @@
 
 -Communication avec l'API sur la page d'inscription. 
 
-**Backlog : **
+**Backlog :**
 
 -Mettre en place l'authentification côté back.
 
