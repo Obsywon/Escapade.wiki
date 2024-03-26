@@ -12,7 +12,7 @@ Après réflexion, nous aurions découpés et organisés nos user stories de cet
 | ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe) En tant qu’utilisateur, je veux pouvoir limiter le nombre de points d'intérêt à afficher lors d'une recherche | 1 | 1 |
 | ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe) En tant qu’utilisateur, je veux pouvoir ajouter un nouveau lieu avec ma position géographique actuelle | 3 | 1 |
 | ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe) En tant qu’utilisateur, je veux pouvoir ajouter un nouveau lieu en sélectionnant sa position. | 3 | 3 |
-| ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe) En tant qu’utilisateur, je veux pouvoir mettre un lieu en favori | - | - |
+| ![redcross](https://github.com/Obsywon/Escapade/assets/86168898/0f0c9eed-93b8-4cb4-9af7-59314542d8ad) En tant qu’utilisateur, je veux pouvoir mettre un lieu en favori | - | - |
 | ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe) En tant qu’utilisateur, je veux pouvoir voir les informations sur mon profil| - | - |
 | ![check](https://github.com/Obsywon/Escapade/assets/86168898/12d18c79-7c64-4f9f-9d1a-a157f300f9fe) En tant qu’utilisateur, je veux pouvoir modifier et ajouter des informations sur mon profil  | - | - |
 | ![redcross](https://github.com/Obsywon/Escapade/assets/86168898/0f0c9eed-93b8-4cb4-9af7-59314542d8ad) En tant qu'utilisateur, je souhaite pouvoir m'authentifier en utilisant d'autres services (Google, Meta, etc.) | - | - |
