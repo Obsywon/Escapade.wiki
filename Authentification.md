@@ -168,4 +168,34 @@ sequenceDiagram
 * Une fois que l'utilisateur est mis à jour avec succès dans la base de données de l'application, UserRepository renvoie une confirmation de réussite à UserMutation.
 * UserMutation renvoie une réponse de succès au client, indiquant que les informations utilisateur ont été mises à jour avec succès.
 
+## Diagramme de séquence Suppression d'un post par l'utilisateur
+
+```mermaid
+sequenceDiagram
+    participant Client
+    participant PostMutation
+    participant UserService
+    participant Utils
+
+    Client->>+PostMutation: Requête de suppression d'un post
+    PostMutation->>+Utils: VerifyFirebaseToken(httpContextAccessor)
+    Utils->>+UserService: GetByIdAsync(userId)
+    UserService-->>-Utils: User
+    alt Utilisateur trouvé
+        PostMutation->>+UserService: DeletePostAsync(userId, postId)
+        UserService-->>-PostMutation: PostDeleted
+        PostMutation-->>Client: Réponse de succès
+    else else
+        PostMutation-->>-Client: Utilisateur non trouvé
+    end
+```
+
+**Descriptif :**
+* Le client envoie une requête de suppression d'un post à PostMutation.
+* PostMutation utilise la méthode VerifyFirebaseToken de Utils pour vérifier le jeton Firebase à l'aide de httpContextAccessor.
+* Utils utilise UserService pour récupérer l'utilisateur à l'aide de GetByIdAsync avec l'identifiant de l'utilisateur (userId).
+* Si l'utilisateur est trouvé, UserService procède à la suppression du post en appelant DeletePostAsync avec les identifiants de l'utilisateur et du post (userId, postId).
+* Une fois que le post est supprimé avec succès, UserService renvoie une confirmation de suppression à PostMutation.
+* PostMutation renvoie une réponse de succès au client, indiquant que le post a été supprimé avec succès.
+* Si l'utilisateur n'est pas trouvé, PostMutation renvoie un message d'erreur au client indiquant que l'utilisateur n'a pas été trouvé.
 
