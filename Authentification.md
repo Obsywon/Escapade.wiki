@@ -40,10 +40,24 @@ De même, l'authentification a été fructueuse avec un projet .NET Azure Functi
 https://github.com/SingletonSean/bugporter
 
 
-## Diagramme Cas d'utilisation Utilisateur
+## Diagramme Cas d'utilisation
 
-<img width="331" alt="image" src="https://github.com/Obsywon/Escapade/assets/75126396/e6b08066-f72e-43f5-8ce2-d7e4b04f1515">
+### Utilisateur
 
+<img width="331" alt="image" src="https://github.com/Obsywon/Escapade/assets/75126396/e6b08066-f72e-43f5-8ce2-d7e4b04f1515"> 
+<img width="332" alt="image" src="https://github.com/Obsywon/Escapade/assets/75126396/11376565-e475-4b95-b861-0de149850380">
+
+### Parcours / voyage
+
+<img width="244" alt="image" src="https://github.com/Obsywon/Escapade/assets/75126396/63fc0cf8-4cc3-4707-b439-d2b6d0e6a605"> 
+<img width="329" alt="image" src="https://github.com/Obsywon/Escapade/assets/75126396/35377f6f-3ce7-4bd4-a003-312e54cd7941"> 
+<img width="418" alt="image" src="https://github.com/Obsywon/Escapade/assets/75126396/317686fe-153d-4591-b2da-bcb19e997104">
+
+<img width="769" alt="image" src="https://github.com/Obsywon/Escapade/assets/75126396/09230f0d-7b1c-4c11-949e-3421f57e6d77">
+
+### Poste
+
+<img width="407" alt="image" src="https://github.com/Obsywon/Escapade/assets/75126396/806c6177-26f6-4f3b-99ea-155c39604ead">
 
 ## Schéma Inscription
 
