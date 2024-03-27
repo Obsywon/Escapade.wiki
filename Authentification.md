@@ -43,7 +43,7 @@ https://github.com/SingletonSean/bugporter
 
 ![Insc](https://github.com/Obsywon/Escapade/assets/78207168/89a7e0b1-c3c7-4ce5-8e23-e2a0a188dc48)
 
-## Diagramme séquence Inscription
+## Diagramme de séquence Inscription
 
 ```mermaid
 sequenceDiagram
@@ -86,7 +86,7 @@ Descriptif:
 ## Schéma Connexion
 ![Blank diagram](https://github.com/Obsywon/Escapade/assets/78207168/f4cba349-6041-4d1a-88cf-03be77dc6b35)
 
-## Diagramme séquence Connexion
+## Diagramme de séquence Connexion
 
 ```mermaid
 sequenceDiagram
