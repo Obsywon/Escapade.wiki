@@ -69,7 +69,7 @@ sequenceDiagram
 
 * Le client envoie une requête d'inscription avec les données de l'utilisateur à UserMutation.
 * UserMutation utilise la méthode RegisterUserAsync de UserRepository pour enregistrer l'utilisateur en fournissant les informations telles que le nom, le prénom, l'e-mail, le mot de passe et la date de naissance.
-* * UserRepository utilise FirebaseAuth pour créer un nouvel utilisateur dans Firebase en appelant CreateUserAsync avec les informations fournies telles que le nom complet, l'e-mail, le mot de passe et la vérification de l'e-mail.
+* UserRepository utilise FirebaseAuth pour créer un nouvel utilisateur dans Firebase en appelant CreateUserAsync avec les informations fournies telles que le nom complet, l'e-mail, le mot de passe et la vérification de l'e-mail.
 * Si l'utilisateur est créé avec succès dans Firebase, FirebaseAuth renvoie l'utilisateur Firebase à UserRepository.
 * Ensuite, UserRepository crée un nouvel utilisateur dans la base de données de l'application en appelant CreateAsync avec les informations de l'utilisateur.
 * Si l'utilisateur est enregistré avec succès dans la base de données de l'application, UserRepository répond à UserMutation avec une réponse d'inscription réussie (UserRegistrationSuccessResponse).
