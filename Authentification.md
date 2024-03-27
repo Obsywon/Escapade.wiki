@@ -42,7 +42,7 @@ https://github.com/SingletonSean/bugporter
 
 ## Diagramme Cas d'utilisation Utilisateur
 
-<img width="392" alt="image" src="https://github.com/Obsywon/Escapade/assets/75126396/4a66b1eb-7d6d-49d0-9fbf-96a71abb48ca">
+<img width="331" alt="image" src="https://github.com/Obsywon/Escapade/assets/75126396/e6b08066-f72e-43f5-8ce2-d7e4b04f1515">
 
 
 ## Schéma Inscription
