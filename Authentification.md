@@ -65,23 +65,16 @@ sequenceDiagram
     UserMutation-->>-Client: RegistrationResponse
 
 ```
-Descriptif:
+**Descriptif:**
 
--Le client envoie une requête d'inscription avec les données de l'utilisateur à UserMutation.
-
--UserMutation utilise la méthode RegisterUserAsync de UserRepository pour enregistrer l'utilisateur en fournissant les informations telles que le nom, le prénom, l'e-mail, le mot de passe et la date de naissance.
-
--UserRepository utilise FirebaseAuth pour créer un nouvel utilisateur dans Firebase en appelant CreateUserAsync avec les informations fournies telles que le nom complet, l'e-mail, le mot de passe et la vérification de l'e-mail.
-
--Si l'utilisateur est créé avec succès dans Firebase, FirebaseAuth renvoie l'utilisateur Firebase à UserRepository.
-
--Ensuite, UserRepository crée un nouvel utilisateur dans la base de données de l'application en appelant CreateAsync avec les informations de l'utilisateur.
-
--Si l'utilisateur est enregistré avec succès dans la base de données de l'application, UserRepository répond à UserMutation avec une réponse d'inscription réussie (UserRegistrationSuccessResponse).
-
--Sinon, s'il y a une erreur lors de l'enregistrement de l'utilisateur dans la base de données de l'application, UserRepository répond à UserMutation avec une réponse d'échec d'inscription (UserRegistrationErrorResponse).
-
--Enfin, UserMutation répond au client avec une réponse d'inscription, que ce soit une réponse d'inscription réussie ou un message d'erreur d'inscription.
+* Le client envoie une requête d'inscription avec les données de l'utilisateur à UserMutation.
+* UserMutation utilise la méthode RegisterUserAsync de UserRepository pour enregistrer l'utilisateur en fournissant les informations telles que le nom, le prénom, l'e-mail, le mot de passe et la date de naissance.
+* * UserRepository utilise FirebaseAuth pour créer un nouvel utilisateur dans Firebase en appelant CreateUserAsync avec les informations fournies telles que le nom complet, l'e-mail, le mot de passe et la vérification de l'e-mail.
+* Si l'utilisateur est créé avec succès dans Firebase, FirebaseAuth renvoie l'utilisateur Firebase à UserRepository.
+* Ensuite, UserRepository crée un nouvel utilisateur dans la base de données de l'application en appelant CreateAsync avec les informations de l'utilisateur.
+* Si l'utilisateur est enregistré avec succès dans la base de données de l'application, UserRepository répond à UserMutation avec une réponse d'inscription réussie (UserRegistrationSuccessResponse).
+* Sinon, s'il y a une erreur lors de l'enregistrement de l'utilisateur dans la base de données de l'application, UserRepository répond à UserMutation avec une réponse d'échec d'inscription (UserRegistrationErrorResponse).
+* Enfin, UserMutation répond au client avec une réponse d'inscription, que ce soit une réponse d'inscription réussie ou un message d'erreur d'inscription.
 
 ## Schéma Connexion
 ![Blank diagram](https://github.com/Obsywon/Escapade/assets/78207168/f4cba349-6041-4d1a-88cf-03be77dc6b35)
@@ -107,23 +100,16 @@ sequenceDiagram
     end
     UserMutation-->>-Client: LoginResponse
 ```
-Descripif :
+**Descripif :**
 
--Le client envoie une requête de connexion avec les identifiants de l'utilisateur à UserMutation.
-
--UserMutation utilise la méthode VerifyFirebaseToken de Utils pour vérifier le jeton Firebase à l'aide de httpContextAccessor.
-
--Une fois que le jeton Firebase est vérifié, Utils utilise FirebaseAuth pour vérifier le jeton d'identification en appelant VerifyIdTokenAsync(token).
-
--Si le jeton Firebase est valide, FirebaseAuth renvoie le jeton Firebase à Utils.
-
--Ensuite, Utils utilise UserRepository pour rechercher l'utilisateur dans la base de données en appelant GetUserByEmailAsync(email).
-
--Si l'utilisateur est trouvé, UserRepository répond à UserMutation avec une réponse de connexion réussie (UserAuthenticationSuccessResponse).
-
--Sinon, si l'utilisateur n'est pas trouvé ou s'il y a une erreur, UserRepository répond à UserMutation avec une réponse d'échec de connexion (UserAuthenticationErrorResponse).
-
--Enfin, UserMutation répond au client avec une réponse de connexion, que ce soit une réponse de connexion réussie ou un message d'erreur de connexion.
+* Le client envoie une requête de connexion avec les identifiants de l'utilisateur à UserMutation.
+* UserMutation utilise la méthode VerifyFirebaseToken de Utils pour vérifier le jeton Firebase à l'aide de httpContextAccessor.
+* Une fois que le jeton Firebase est vérifié, Utils utilise FirebaseAuth pour vérifier le jeton d'identification en appelant VerifyIdTokenAsync(token).
+* Si le jeton Firebase est valide, FirebaseAuth renvoie le jeton Firebase à Utils.
+* Ensuite, Utils utilise UserRepository pour rechercher l'utilisateur dans la base de données en appelant GetUserByEmailAsync(email).
+* Si l'utilisateur est trouvé, UserRepository répond à UserMutation avec une réponse de connexion réussie (UserAuthenticationSuccessResponse).
+* Sinon, si l'utilisateur n'est pas trouvé ou s'il y a une erreur, UserRepository répond à UserMutation avec une réponse d'échec de connexion (UserAuthenticationErrorResponse).
+* Enfin, UserMutation répond au client avec une réponse de connexion, que ce soit une réponse de connexion réussie ou un message d'erreur de connexion.
 
 ## Diagramme de séquence d'authentification
 
@@ -146,15 +132,40 @@ sequenceDiagram
         UserMutation-->>-Client: Réponse d'échec d'authentification
     end   
 ```
-Dans ce diagramme :  processus général d'authentification d'un utilisateur dans le système
+**Dans ce diagramme :  processus général d'authentification d'un utilisateur dans le système**
 
--Le client envoie une requête d'authentification avec l'email et le mot de passe à UserMutation.
+* Le client envoie une requête d'authentification avec l'email et le mot de passe à UserMutation.
+* UserMutation transmet cette demande à UserService.
+* UserService utilise le service d'authentification Firebase (FirebaseAuth) pour vérifier l'utilisateur avec l'email et le mot de passe fournis.
+* Si l'authentification réussit, UserService récupère les informations de l'utilisateur à partir de la base de données.
+* Enfin, UserMutation répond au client avec succès et retourne les informations de l'utilisateur authentifié. Sinon, il répond avec un échec d'authentification.
 
--UserMutation transmet cette demande à UserService.
+## Diagramme de séquence Mise à jour informations utilisateur
 
--UserService utilise le service d'authentification Firebase (FirebaseAuth) pour vérifier l'utilisateur avec l'email et le mot de passe fournis.
+```mermaid
+sequenceDiagram
+    participant Client
+    participant UserMutation
+    participant UserRepository
+    participant Utils
 
--Si l'authentification réussit, UserService récupère les informations de l'utilisateur à partir de la base de données.
+    Client->>+UserMutation: Requête de mise à jour des informations utilisateur
+    UserMutation->>+Utils: VerifyFirebaseToken(httpContextAccessor)
+    Utils->>-UserRepository: GetByIdAsync(userId)
+    UserRepository-->>Utils: User
+    UserMutation->>+UserRepository: UpdateAsync(user)
+    UserRepository-->>-UserMutation: UserUpdated
+    UserMutation-->>-Client: Réponse de succès
 
--Enfin, UserMutation répond au client avec succès et retourne les informations de l'utilisateur authentifié. Sinon, il répond avec un échec d'authentification.
+```
+
+**Descriptif :** 
+* L'utilisateur envoie une requête de mise à jour des informations utilisateur à UserMutation.
+* UserMutation utilise la méthode VerifyFirebaseToken de Utils pour vérifier le jeton Firebase à l'aide de httpContextAccessor.
+* Utils utilise UserRepository pour récupérer l'utilisateur à mettre à jour en appelant GetByIdAsync avec l'identifiant de l'utilisateur (userId).
+* UserRepository retourne l'utilisateur trouvé à Utils.
+* UserMutation utilise UserRepository pour mettre à jour les informations de l'utilisateur en appelant UpdateAsync avec l'utilisateur mis à jour.
+* Une fois que l'utilisateur est mis à jour avec succès dans la base de données de l'application, UserRepository renvoie une confirmation de réussite à UserMutation.
+* UserMutation renvoie une réponse de succès au client, indiquant que les informations utilisateur ont été mises à jour avec succès.
+
 
