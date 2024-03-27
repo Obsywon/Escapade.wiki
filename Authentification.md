@@ -39,7 +39,7 @@ De même, l'authentification a été fructueuse avec un projet .NET Azure Functi
 
 https://github.com/SingletonSean/bugporter
 
-# Schéma Inscription
+## Schéma Inscription
 
 ![Insc](https://github.com/Obsywon/Escapade/assets/78207168/89a7e0b1-c3c7-4ce5-8e23-e2a0a188dc48)
 
@@ -65,7 +65,7 @@ sequenceDiagram
     UserMutation-->>-Client: RegistrationResponse
 
 ```
-Descripti:
+Descriptif:
 
 -Le client envoie une requête d'inscription avec les données de l'utilisateur à UserMutation.
 
@@ -83,10 +83,10 @@ Descripti:
 
 -Enfin, UserMutation répond au client avec une réponse d'inscription, que ce soit une réponse d'inscription réussie ou un message d'erreur d'inscription.
 
-# Schéma Connexion
+## Schéma Connexion
 ![Blank diagram](https://github.com/Obsywon/Escapade/assets/78207168/f4cba349-6041-4d1a-88cf-03be77dc6b35)
 
-# Diagramme séquence Connexion
+## Diagramme séquence Connexion
 
 ```mermaid
 sequenceDiagram
