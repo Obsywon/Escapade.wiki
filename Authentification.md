@@ -39,6 +39,12 @@ De même, l'authentification a été fructueuse avec un projet .NET Azure Functi
 
 https://github.com/SingletonSean/bugporter
 
+
+## Diagramme Cas d'utilisation Utilisateur
+
+<img width="392" alt="image" src="https://github.com/Obsywon/Escapade/assets/75126396/4a66b1eb-7d6d-49d0-9fbf-96a71abb48ca">
+
+
 ## Schéma Inscription
 
 ![Insc](https://github.com/Obsywon/Escapade/assets/78207168/89a7e0b1-c3c7-4ce5-8e23-e2a0a188dc48)
