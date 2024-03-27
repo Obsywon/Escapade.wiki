@@ -43,26 +43,53 @@ https://github.com/SingletonSean/bugporter
 
 ![Insc](https://github.com/Obsywon/Escapade/assets/78207168/89a7e0b1-c3c7-4ce5-8e23-e2a0a188dc48)
 
-# Schéma Connexion
-![Blank diagram](https://github.com/Obsywon/Escapade/assets/78207168/f4cba349-6041-4d1a-88cf-03be77dc6b35)
-
 # Diagramme séquence Inscription
 ```mermaid
 sequenceDiagram
-    actor Utilisateur
-    participant Système
+    participant Client
+    participant UserMutation
+    participant UserRepository
+    participant FirebaseAuth
 
-    Utilisateur->>+Système: S'inscrit sur la plateforme
-    Utilisateur->>Système: Fournit ses informations (nom, prénom, e-mail, mot de passe, date de naissance)
-
-    alt Données valides
-        Système->>Système: Vérification des données
-        Système->>Système: Création utilisateur dans la base de données
-        Système->>Utilisateur: Envoi confirmation d'inscription
-    else Données invalides
-        Système->>-Utilisateur: Affichage message d'erreur
+    Client->>+UserMutation: Requête d'inscription avec données utilisateur
+    UserMutation->>+UserRepository: RegisterUserAsync(name, lastName, email, password, birthDate)
+    UserRepository->>+FirebaseAuth: CreateUserAsync(displayName, email, password, emailVerified)
+    FirebaseAuth-->>-UserRepository: FirebaseUser
+    alt Utilisateur enregistré avec succès
+        UserRepository->>UserRepository: CreateAsync(newUser)
+        UserRepository-->>UserMutation: UserRegistrationSuccessResponse
+    else else
+        UserRepository-->>-UserMutation: UserRegistrationErrorResponse
     end
+    UserMutation-->>-Client: RegistrationResponse
+
 ```
+
+# Schéma Connexion
+![Blank diagram](https://github.com/Obsywon/Escapade/assets/78207168/f4cba349-6041-4d1a-88cf-03be77dc6b35)
+
+# Diagramme séquence Connexion
+```mermaid
+sequenceDiagram
+    participant Client
+    participant UserMutation
+    participant UserRepository
+    participant Utils
+
+    Client->>+UserMutation: Requête de connexion avec identifiants utilisateur
+    UserMutation->>+Utils: VerifyFirebaseToken(httpContextAccessor)
+    Utils->>+FirebaseAuth: VerifyIdTokenAsync(token)
+    FirebaseAuth-->>-Utils: FirebaseToken
+    alt Token Firebase valide
+        Utils->>-UserRepository: GetUserByEmailAsync(email)
+        UserRepository-->>UserMutation: UserAuthenticationSuccessResponse
+    else else
+        UserRepository-->>UserMutation: UserAuthenticationErrorResponse
+    end
+    UserMutation-->>-Client: LoginResponse
+```
+
+
 
     
 
