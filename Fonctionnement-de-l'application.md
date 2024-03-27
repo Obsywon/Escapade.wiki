@@ -67,7 +67,8 @@ sequenceDiagram
     JourneyService-->>-JourneyMutation: Nouveau voyage créé
     JourneyMutation-->>-Client: Réponse de succès
 ```
-Descriptif
+Descriptif :
+
 -Le client envoie une requête de création d'un nouveau voyage à JourneyMutation.
 
 -JourneyMutation utilise la méthode VerifyFirebaseToken de Utils pour vérifier le jeton d'authentification Firebase via httpContextAccessor.
